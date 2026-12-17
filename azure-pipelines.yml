@@ -89,4 +89,4 @@ stages:
       debugBuild: 'no'
       buildOutputLocation: 'Built'
       archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\ni_synchronization_custom_device'
-      repoName: 'niveristand-synchronization-custom-device'
+      repoName: 'ni_synchronization_custom_device'
